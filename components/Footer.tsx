@@ -1,0 +1,9 @@
+import Link from "next/link";
+import { asset,logo,categories,categoryUrl,primaryPhone,commercialPhone } from "@/lib/catalog";
+import { Phone, Mail, MapPin, ArrowLeft } from "lucide-react";
+export default function Footer(){return <footer className="footer"><div className="container footer-main">
+ <div className="footer-intro"><Link prefetch={false} href="/" className="brand footer-brand">{logo&&<img src={asset(logo)} width="47" height="47" alt="واترآب"/>}<div><strong>واترآب<span>.</span></strong><small>WATERAB</small></div></Link><p>گروه صنعتی واترآب؛ بیش از ۲۵ سال تجربه در تولید و تأمین قطعات فاضلابی کشور.</p><Link prefetch={false} className="footer-link" href="/درباره-ما/">بیشتر درباره واترآب <ArrowLeft size={16}/></Link></div>
+ <div><h3>محصولات</h3><div className="footer-links">{categories.slice(0,8).map(c=><Link prefetch={false} href={categoryUrl(c.slug)} key={c.slug}>{c.title}</Link>)}</div></div>
+ <div><h3>دسترسی سریع</h3><div className="footer-links"><Link prefetch={false} href="/محصولات/">کاتالوگ محصولات</Link><Link prefetch={false} href="/مقالات/">دانشنامه فاضلاب</Link><Link prefetch={false} href="/درباره-ما/">درباره ما</Link><Link prefetch={false} href="/تماس-با-ما/">تماس با ما</Link><Link prefetch={false} href="/تتتتتت/">سبد استعلام</Link></div></div>
+ <div><h3>ارتباط با واترآب</h3><div className="footer-contacts"><a href={"tel:"+primaryPhone}><Phone size={17}/><span dir="ltr">۰۸۶ ۴۲۳۴۲۷۸۱</span></a><a href={"tel:"+commercialPhone}><Phone size={17}/><span dir="ltr">۰۹۱۰ ۹۱۰۴۹۰۷</span></a><a href="mailto:info@waterab.ir"><Mail size={17}/><span dir="ltr">info@waterab.ir</span></a><span><MapPin size={18}/> ساوه، شهر صنعتی کاوه، خیابان یکم، شماره ۱۵</span></div></div>
+ </div><div className="container footer-bottom"><span>تمام حقوق متعلق به مجموعه واترآب است.</span><span>تأمین‌کننده محصولات فاضلابی در ایران</span></div></footer>}

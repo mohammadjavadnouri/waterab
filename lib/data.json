@@ -1,0 +1,1271 @@
+{
+  "products": [
+    {
+      "id": 1690,
+      "name": "چهار راهی 45 درجه سایز 160",
+      "slug": "چهار-راهی-45-درجه-سایز-160",
+      "category": "چهارراه",
+      "price": 2920000,
+      "sizes": [
+        160
+      ],
+      "angle": 45,
+      "description": "",
+      "specs": [],
+      "photos": [
+        "/images/original/1422.webp"
+      ],
+      "render": "cross-45",
+      "source": "https://waterab.ir/product/%da%86%d9%87%d8%a7%d8%b1-%d8%b1%d8%a7%d9%87%db%8c-45-%d8%af%d8%b1%d8%ac%d9%87-%d8%b3%d8%a7%db%8c%d8%b2-160/",
+      "inStock": true
+    },
+    {
+      "id": 1400,
+      "name": "چهار راهی90درجه دوجداره 160به 110",
+      "slug": "چهار-راهی-دوجداره-160به-دوجداره-90-درجه-سای-2",
+      "category": "چهارراه",
+      "price": 2820000,
+      "sizes": [
+        160,
+        110
+      ],
+      "angle": 90,
+      "description": "",
+      "specs": [],
+      "photos": [
+        "/images/original/1416.webp"
+      ],
+      "render": "cross-90",
+      "source": "https://waterab.ir/product/%da%86%d9%87%d8%a7%d8%b1-%d8%b1%d8%a7%d9%87%db%8c-%d8%af%d9%88%d8%ac%d8%af%d8%a7%d8%b1%d9%87-160%d8%a8%d9%87-%d8%af%d9%88%d8%ac%d8%af%d8%a7%d8%b1%d9%87-90-%d8%af%d8%b1%d8%ac%d9%87-%d8%b3%d8%a7%db%8c-2/",
+      "inStock": true
+    },
+    {
+      "id": 1398,
+      "name": "چهار راهی90 درجه  دوجداره 160به تکجداره نافی پوش فیت سایز 110",
+      "slug": "چهار-راهی-دوجداره-160به-تکجداره-نافی-پوش-4",
+      "category": "چهارراه",
+      "price": 2820000,
+      "sizes": [
+        160,
+        110
+      ],
+      "angle": 90,
+      "description": "",
+      "specs": [],
+      "photos": [
+        "/images/original/1417.webp"
+      ],
+      "render": "cross-90",
+      "source": "https://waterab.ir/product/%da%86%d9%87%d8%a7%d8%b1-%d8%b1%d8%a7%d9%87%db%8c-%d8%af%d9%88%d8%ac%d8%af%d8%a7%d8%b1%d9%87-160%d8%a8%d9%87-%d8%aa%da%a9%d8%ac%d8%af%d8%a7%d8%b1%d9%87-%d9%86%d8%a7%d9%81%db%8c-%d9%be%d9%88%d8%b4-4/",
+      "inStock": true
+    },
+    {
+      "id": 1396,
+      "name": "چهار راهی 90 درجه دوجدار160به 125",
+      "slug": "چهار-راهی-دوجداره-160به-دوجداره-90-درجه-سای",
+      "category": "چهارراه",
+      "price": 2840000,
+      "sizes": [
+        160,
+        125
+      ],
+      "angle": 90,
+      "description": "",
+      "specs": [],
+      "photos": [
+        "/images/original/1416.webp"
+      ],
+      "render": "cross-90",
+      "source": "https://waterab.ir/product/%da%86%d9%87%d8%a7%d8%b1-%d8%b1%d8%a7%d9%87%db%8c-%d8%af%d9%88%d8%ac%d8%af%d8%a7%d8%b1%d9%87-160%d8%a8%d9%87-%d8%af%d9%88%d8%ac%d8%af%d8%a7%d8%b1%d9%87-90-%d8%af%d8%b1%d8%ac%d9%87-%d8%b3%d8%a7%db%8c/",
+      "inStock": true
+    },
+    {
+      "id": 1394,
+      "name": "چهار راهی  90 درجه دوجداره 160به تکجداره نافی پوش فیت سایز 125",
+      "slug": "چهار-راهی-دوجداره-160به-تکجداره-نافی-پوش-3",
+      "category": "چهارراه",
+      "price": 2840000,
+      "sizes": [
+        160,
+        125
+      ],
+      "angle": 90,
+      "description": "",
+      "specs": [],
+      "photos": [
+        "/images/original/1417.webp"
+      ],
+      "render": "cross-90",
+      "source": "https://waterab.ir/product/%da%86%d9%87%d8%a7%d8%b1-%d8%b1%d8%a7%d9%87%db%8c-%d8%af%d9%88%d8%ac%d8%af%d8%a7%d8%b1%d9%87-160%d8%a8%d9%87-%d8%aa%da%a9%d8%ac%d8%af%d8%a7%d8%b1%d9%87-%d9%86%d8%a7%d9%81%db%8c-%d9%be%d9%88%d8%b4-3/",
+      "inStock": true
+    },
+    {
+      "id": 1392,
+      "name": "چهار راهی90 درجه دوجداره  سایز 160",
+      "slug": "چهار-راهی-دوجداره-90-درجه-سایز-160",
+      "category": "چهارراه",
+      "price": 2920000,
+      "sizes": [
+        160
+      ],
+      "angle": 90,
+      "description": "",
+      "specs": [],
+      "photos": [
+        "/images/original/1419.webp"
+      ],
+      "render": "cross-90",
+      "source": "https://waterab.ir/product/%da%86%d9%87%d8%a7%d8%b1-%d8%b1%d8%a7%d9%87%db%8c-%d8%af%d9%88%d8%ac%d8%af%d8%a7%d8%b1%d9%87-90-%d8%af%d8%b1%d8%ac%d9%87-%d8%b3%d8%a7%db%8c%d8%b2-160/",
+      "inStock": true
+    },
+    {
+      "id": 1386,
+      "name": "چهار راهی90 درجه  دوجداره به تکجداره نافی پوش فیت سایز 160",
+      "slug": "چهار-راهی-دوجداره-به-تکجداره-نافی-پوش-2",
+      "category": "چهارراه",
+      "price": 2920000,
+      "sizes": [
+        160
+      ],
+      "angle": 90,
+      "description": "",
+      "specs": [],
+      "photos": [
+        "/images/original/1418.webp"
+      ],
+      "render": "cross-90",
+      "source": "https://waterab.ir/product/%da%86%d9%87%d8%a7%d8%b1-%d8%b1%d8%a7%d9%87%db%8c-%d8%af%d9%88%d8%ac%d8%af%d8%a7%d8%b1%d9%87-%d8%a8%d9%87-%d8%aa%da%a9%d8%ac%d8%af%d8%a7%d8%b1%d9%87-%d9%86%d8%a7%d9%81%db%8c-%d9%be%d9%88%d8%b4-2/",
+      "inStock": true
+    },
+    {
+      "id": 1381,
+      "name": "چهار راهی 45 درجه دوجداره 160به تکجداره نافی پوش فیت  سایز 125",
+      "slug": "چهار-راهی-دوجداره-160به-تکجداره-نافی-پوش-2",
+      "category": "چهارراه",
+      "price": 2840000,
+      "sizes": [
+        160,
+        125
+      ],
+      "angle": 45,
+      "description": "",
+      "specs": [],
+      "photos": [
+        "/images/original/1423.webp"
+      ],
+      "render": "cross-45",
+      "source": "https://waterab.ir/product/%da%86%d9%87%d8%a7%d8%b1-%d8%b1%d8%a7%d9%87%db%8c-%d8%af%d9%88%d8%ac%d8%af%d8%a7%d8%b1%d9%87-160%d8%a8%d9%87-%d8%aa%da%a9%d8%ac%d8%af%d8%a7%d8%b1%d9%87-%d9%86%d8%a7%d9%81%db%8c-%d9%be%d9%88%d8%b4-2/",
+      "inStock": true
+    },
+    {
+      "id": 1383,
+      "name": "چهار راهی45 درجه  دوجداره  160به 125",
+      "slug": "چهار-راهی-دوجداره-45-درجه-سایز-125",
+      "category": "چهارراه",
+      "price": 2840000,
+      "sizes": [
+        160,
+        125
+      ],
+      "angle": 45,
+      "description": "",
+      "specs": [],
+      "photos": [
+        "/images/original/1420.webp"
+      ],
+      "render": "cross-45",
+      "source": "https://waterab.ir/product/%da%86%d9%87%d8%a7%d8%b1-%d8%b1%d8%a7%d9%87%db%8c-%d8%af%d9%88%d8%ac%d8%af%d8%a7%d8%b1%d9%87-45-%d8%af%d8%b1%d8%ac%d9%87-%d8%b3%d8%a7%db%8c%d8%b2-125/",
+      "inStock": true
+    },
+    {
+      "id": 1379,
+      "name": "چهار راهی45 درجه دوجداره160 به110",
+      "slug": "چهار-راهی-دوجداره-45-درجه-سایز-110",
+      "category": "چهارراه",
+      "price": 2820000,
+      "sizes": [
+        160,
+        110
+      ],
+      "angle": 45,
+      "description": "",
+      "specs": [],
+      "photos": [
+        "/images/original/1420.webp"
+      ],
+      "render": "cross-45",
+      "source": "https://waterab.ir/product/%da%86%d9%87%d8%a7%d8%b1-%d8%b1%d8%a7%d9%87%db%8c-%d8%af%d9%88%d8%ac%d8%af%d8%a7%d8%b1%d9%87-45-%d8%af%d8%b1%d8%ac%d9%87-%d8%b3%d8%a7%db%8c%d8%b2-110/",
+      "inStock": true
+    },
+    {
+      "id": 1377,
+      "name": "چهار راهی45 درجه دوجداره 160به تکجداره نافی پوش فیت  سایز 110",
+      "slug": "چهار-راهی-دوجداره-160به-تکجداره-نافی-پوش",
+      "category": "چهارراه",
+      "price": 2820000,
+      "sizes": [
+        160,
+        110
+      ],
+      "angle": 45,
+      "description": "",
+      "specs": [],
+      "photos": [
+        "/images/original/1423.webp"
+      ],
+      "render": "cross-45",
+      "source": "https://waterab.ir/product/%da%86%d9%87%d8%a7%d8%b1-%d8%b1%d8%a7%d9%87%db%8c-%d8%af%d9%88%d8%ac%d8%af%d8%a7%d8%b1%d9%87-160%d8%a8%d9%87-%d8%aa%da%a9%d8%ac%d8%af%d8%a7%d8%b1%d9%87-%d9%86%d8%a7%d9%81%db%8c-%d9%be%d9%88%d8%b4/",
+      "inStock": true
+    },
+    {
+      "id": 1373,
+      "name": "چهار راهی 45 درجه دوجداره به تکجداره نافی پوش فیت سایز 160",
+      "slug": "چهار-راهی-دوجداره-به-تکجداره-نافی-پوش-ف",
+      "category": "چهارراه",
+      "price": 2400000,
+      "sizes": [
+        160
+      ],
+      "angle": 45,
+      "description": "",
+      "specs": [],
+      "photos": [
+        "/images/original/1421.webp"
+      ],
+      "render": "cross-45",
+      "source": "https://waterab.ir/product/%da%86%d9%87%d8%a7%d8%b1-%d8%b1%d8%a7%d9%87%db%8c-%d8%af%d9%88%d8%ac%d8%af%d8%a7%d8%b1%d9%87-%d8%a8%d9%87-%d8%aa%da%a9%d8%ac%d8%af%d8%a7%d8%b1%d9%87-%d9%86%d8%a7%d9%81%db%8c-%d9%be%d9%88%d8%b4-%d9%81/",
+      "inStock": true
+    },
+    {
+      "id": 913,
+      "name": "دریچه بازدید لولادار",
+      "slug": "دریچه-بازدید-لولادار",
+      "category": "دریچه-بازدید",
+      "price": 110000,
+      "sizes": [],
+      "angle": null,
+      "description": "",
+      "specs": [],
+      "photos": [
+        "/images/original/904.webp",
+        "/images/original/906.webp"
+      ],
+      "render": "access",
+      "source": "https://waterab.ir/product/%d8%af%d8%b1%db%8c%da%86%d9%87-%d8%a8%d8%a7%d8%b2%d8%af%db%8c%d8%af-%d9%84%d9%88%d9%84%d8%a7%d8%af%d8%a7%d8%b1/",
+      "inStock": true
+    },
+    {
+      "id": 1296,
+      "name": "لوله رایزری سایز 200",
+      "slug": "لوله-رایزری-سایز-200",
+      "category": "لوله",
+      "price": 3960000,
+      "sizes": [
+        200
+      ],
+      "angle": null,
+      "description": "",
+      "specs": [],
+      "photos": [
+        "/images/original/1332.webp"
+      ],
+      "render": "riser",
+      "source": "https://waterab.ir/product/%d9%84%d9%88%d9%84%d9%87-%d8%b1%d8%a7%db%8c%d8%b2%d8%b1%db%8c-%d8%b3%d8%a7%db%8c%d8%b2-200/",
+      "inStock": true
+    },
+    {
+      "id": 1246,
+      "name": "کوپلر سایز 160",
+      "slug": "کوپلر-سایز-160",
+      "category": "کوپلر",
+      "price": 720000,
+      "sizes": [
+        160
+      ],
+      "angle": null,
+      "description": "",
+      "specs": [],
+      "photos": [
+        "/images/original/1211.webp"
+      ],
+      "render": "coupler",
+      "source": "https://waterab.ir/product/%da%a9%d9%88%d9%be%d9%84%d8%b1-%d8%b3%d8%a7%db%8c%d8%b2-160/",
+      "inStock": true
+    },
+    {
+      "id": 1248,
+      "name": "کوپلر سایز 125",
+      "slug": "کوپلر-سایز-125",
+      "category": "کوپلر",
+      "price": 451000,
+      "sizes": [
+        125
+      ],
+      "angle": null,
+      "description": "",
+      "specs": [],
+      "photos": [
+        "/images/original/1211.webp"
+      ],
+      "render": "coupler",
+      "source": "https://waterab.ir/product/%da%a9%d9%88%d9%be%d9%84%d8%b1-%d8%b3%d8%a7%db%8c%d8%b2-125/",
+      "inStock": true
+    },
+    {
+      "id": 1250,
+      "name": "کوپلر سایز 110",
+      "slug": "کوپلر-سایز-110",
+      "category": "کوپلر",
+      "price": 390000,
+      "sizes": [
+        110
+      ],
+      "angle": null,
+      "description": "",
+      "specs": [],
+      "photos": [
+        "/images/original/1211.webp"
+      ],
+      "render": "coupler",
+      "source": "https://waterab.ir/product/%da%a9%d9%88%d9%be%d9%84%d8%b1-%d8%b3%d8%a7%db%8c%d8%b2-110/",
+      "inStock": true
+    },
+    {
+      "id": 1254,
+      "name": "واشر سایز 160",
+      "slug": "واشر-سایز-160",
+      "category": "واشر",
+      "price": 132000,
+      "sizes": [
+        160
+      ],
+      "angle": null,
+      "description": "",
+      "specs": [],
+      "photos": [
+        "/images/original/1253.webp"
+      ],
+      "render": "gasket",
+      "source": "https://waterab.ir/product/%d9%88%d8%a7%d8%b4%d8%b1-%d8%b3%d8%a7%db%8c%d8%b2-160/",
+      "inStock": true
+    },
+    {
+      "id": 1261,
+      "name": "واشر سایز 125",
+      "slug": "واشر-سایز-125",
+      "category": "واشر",
+      "price": 94000,
+      "sizes": [
+        125
+      ],
+      "angle": null,
+      "description": "",
+      "specs": [],
+      "photos": [
+        "/images/original/1253.webp"
+      ],
+      "render": "gasket",
+      "source": "https://waterab.ir/product/%d9%88%d8%a7%d8%b4%d8%b1-%d8%b3%d8%a7%db%8c%d8%b2-125/",
+      "inStock": true
+    },
+    {
+      "id": 1265,
+      "name": "واشر سایز 110",
+      "slug": "واشر-سایز-110",
+      "category": "واشر",
+      "price": 85000,
+      "sizes": [
+        110
+      ],
+      "angle": null,
+      "description": "",
+      "specs": [],
+      "photos": [
+        "/images/original/1253.webp"
+      ],
+      "render": "gasket",
+      "source": "https://waterab.ir/product/%d9%88%d8%a7%d8%b4%d8%b1-%d8%b3%d8%a7%db%8c%d8%b2-110/",
+      "inStock": true
+    },
+    {
+      "id": 1236,
+      "name": "سیفون تکجداره به دوجداره سایز  110",
+      "slug": "سیفون-تکجداره-به-دوجداره-110",
+      "category": "سیفون",
+      "price": 1450000,
+      "sizes": [
+        110
+      ],
+      "angle": null,
+      "description": "",
+      "specs": [],
+      "photos": [
+        "/images/original/1245.webp",
+        "/images/original/1231.webp"
+      ],
+      "render": "trap",
+      "source": "https://waterab.ir/product/%d8%b3%db%8c%d9%81%d9%88%d9%86-%d8%aa%da%a9%d8%ac%d8%af%d8%a7%d8%b1%d9%87-%d8%a8%d9%87-%d8%af%d9%88%d8%ac%d8%af%d8%a7%d8%b1%d9%87-110/",
+      "inStock": true
+    },
+    {
+      "id": 1234,
+      "name": "سیفون تکجداره به دوجداره سایز 125",
+      "slug": "سیفون-تکجداره-به-دوجداره-سایز-125",
+      "category": "سیفون",
+      "price": 1870000,
+      "sizes": [
+        125
+      ],
+      "angle": null,
+      "description": "",
+      "specs": [],
+      "photos": [
+        "/images/original/1245.webp",
+        "/images/original/1231.webp"
+      ],
+      "render": "trap",
+      "source": "https://waterab.ir/product/%d8%b3%db%8c%d9%81%d9%88%d9%86-%d8%aa%da%a9%d8%ac%d8%af%d8%a7%d8%b1%d9%87-%d8%a8%d9%87-%d8%af%d9%88%d8%ac%d8%af%d8%a7%d8%b1%d9%87-%d8%b3%d8%a7%db%8c%d8%b2-125/",
+      "inStock": true
+    },
+    {
+      "id": 1227,
+      "name": "سیفون تکجداره به دوجداره سایز 160",
+      "slug": "سیفون-تکجداره-به-دوجداره-سایز-160",
+      "category": "سیفون",
+      "price": 2950000,
+      "sizes": [
+        160
+      ],
+      "angle": null,
+      "description": "",
+      "specs": [],
+      "photos": [
+        "/images/original/1244.webp",
+        "/images/original/1231.webp"
+      ],
+      "render": "trap",
+      "source": "https://waterab.ir/product/%d8%b3%db%8c%d9%81%d9%88%d9%86-%d8%aa%da%a9%d8%ac%d8%af%d8%a7%d8%b1%d9%87-%d8%a8%d9%87-%d8%af%d9%88%d8%ac%d8%af%d8%a7%d8%b1%d9%87-%d8%b3%d8%a7%db%8c%d8%b2-160/",
+      "inStock": true
+    },
+    {
+      "id": 1201,
+      "name": "تبدیل تکجداره 160 به110 دوجداره",
+      "slug": "تبدیل-تکجداره-160-به110-دوجداره",
+      "category": "تبدیل",
+      "price": 946000,
+      "sizes": [
+        160,
+        110
+      ],
+      "angle": null,
+      "description": "",
+      "specs": [],
+      "photos": [
+        "/images/original/1202.webp"
+      ],
+      "render": "reducer",
+      "source": "https://waterab.ir/product/%d8%aa%d8%a8%d8%af%db%8c%d9%84-%d8%aa%da%a9%d8%ac%d8%af%d8%a7%d8%b1%d9%87-160-%d8%a8%d9%87110-%d8%af%d9%88%d8%ac%d8%af%d8%a7%d8%b1%d9%87/",
+      "inStock": true
+    },
+    {
+      "id": 1193,
+      "name": "تبدیل تکجداره 160 به125 پوش فیت",
+      "slug": "تبدیل-تکجداره-160-به125-پوش-فیت",
+      "category": "تبدیل",
+      "price": 435000,
+      "sizes": [
+        160,
+        125
+      ],
+      "angle": null,
+      "description": "",
+      "specs": [],
+      "photos": [
+        "/images/original/1198.webp"
+      ],
+      "render": "reducer",
+      "source": "https://waterab.ir/product/%d8%aa%d8%a8%d8%af%db%8c%d9%84-%d8%aa%da%a9%d8%ac%d8%af%d8%a7%d8%b1%d9%87-160-%d8%a8%d9%87125-%d9%be%d9%88%d8%b4-%d9%81%db%8c%d8%aa/",
+      "inStock": true
+    },
+    {
+      "id": 1190,
+      "name": "تبدیل دوجداره 160 به160 پوش فیت",
+      "slug": "تبدیل-تکجداره-160-به160-پوش-فیت",
+      "category": "تبدیل",
+      "price": 528000,
+      "sizes": [
+        160
+      ],
+      "angle": null,
+      "description": "",
+      "specs": [],
+      "photos": [
+        "/images/original/1191.webp",
+        "/images/original/1090.webp"
+      ],
+      "render": "reducer",
+      "source": "https://waterab.ir/product/%d8%aa%d8%a8%d8%af%db%8c%d9%84-%d8%aa%da%a9%d8%ac%d8%af%d8%a7%d8%b1%d9%87-160-%d8%a8%d9%87160-%d9%be%d9%88%d8%b4-%d9%81%db%8c%d8%aa/",
+      "inStock": true
+    },
+    {
+      "id": 1186,
+      "name": "تبدیل تکجداره به دوجداره سایز 160",
+      "slug": "تبدیل-تکجداره-به-دوجداره-سایز-160",
+      "category": "تبدیل",
+      "price": 528000,
+      "sizes": [
+        160
+      ],
+      "angle": null,
+      "description": "",
+      "specs": [],
+      "photos": [
+        "/images/original/920.webp"
+      ],
+      "render": "reducer",
+      "source": "https://waterab.ir/product/%d8%aa%d8%a8%d8%af%db%8c%d9%84-%d8%aa%da%a9%d8%ac%d8%af%d8%a7%d8%b1%d9%87-%d8%a8%d9%87-%d8%af%d9%88%d8%ac%d8%af%d8%a7%d8%b1%d9%87-%d8%b3%d8%a7%db%8c%d8%b2-160/",
+      "inStock": true
+    },
+    {
+      "id": 1178,
+      "name": "تبدیل تکجداره به دوجداره سایز 125",
+      "slug": "تبدیل-تکجداره-به-دوجداره-سایز-125",
+      "category": "تبدیل",
+      "price": 435000,
+      "sizes": [
+        125
+      ],
+      "angle": null,
+      "description": "",
+      "specs": [],
+      "photos": [
+        "/images/original/920.webp"
+      ],
+      "render": "reducer",
+      "source": "https://waterab.ir/product/%d8%aa%d8%a8%d8%af%db%8c%d9%84-%d8%aa%da%a9%d8%ac%d8%af%d8%a7%d8%b1%d9%87-%d8%a8%d9%87-%d8%af%d9%88%d8%ac%d8%af%d8%a7%d8%b1%d9%87-%d8%b3%d8%a7%db%8c%d8%b2-125/",
+      "inStock": true
+    },
+    {
+      "id": 1170,
+      "name": "سه راهی 45 درجه سایز 160 سه سر کوپلر",
+      "slug": "سه-راهی-45-درجه-سایز-160-سه-سر-کوپلر",
+      "category": "سه-راهی",
+      "price": 3400000,
+      "sizes": [
+        160
+      ],
+      "angle": 45,
+      "description": "",
+      "specs": [],
+      "photos": [
+        "/images/original/1091.webp"
+      ],
+      "render": "tee-45",
+      "source": "https://waterab.ir/product/%d8%b3%d9%87-%d8%b1%d8%a7%d9%87%db%8c-45-%d8%af%d8%b1%d8%ac%d9%87-%d8%b3%d8%a7%db%8c%d8%b2-160-%d8%b3%d9%87-%d8%b3%d8%b1-%da%a9%d9%88%d9%be%d9%84%d8%b1/",
+      "inStock": true
+    },
+    {
+      "id": 1168,
+      "name": "سه راهی 45 درجه سایز 125 سه سر کوپلر",
+      "slug": "سه-راهی-45-درجه-سایز-125-سه-سر-کوپلر",
+      "category": "سه-راهی",
+      "price": 2145000,
+      "sizes": [
+        125
+      ],
+      "angle": 45,
+      "description": "",
+      "specs": [],
+      "photos": [
+        "/images/original/1091.webp"
+      ],
+      "render": "tee-45",
+      "source": "https://waterab.ir/product/%d8%b3%d9%87-%d8%b1%d8%a7%d9%87%db%8c-45-%d8%af%d8%b1%d8%ac%d9%87-%d8%b3%d8%a7%db%8c%d8%b2-125-%d8%b3%d9%87-%d8%b3%d8%b1-%da%a9%d9%88%d9%be%d9%84%d8%b1/",
+      "inStock": true
+    },
+    {
+      "id": 1166,
+      "name": "سه راهی 90 درجه سایز 160 سه سر کوپلر",
+      "slug": "سه-راهی-90-درجه-سایز-160-سه-سر-کوپلر",
+      "category": "سه-راهی",
+      "price": 4050000,
+      "sizes": [
+        160
+      ],
+      "angle": 90,
+      "description": "",
+      "specs": [],
+      "photos": [
+        "/images/original/1155.webp"
+      ],
+      "render": "tee-90",
+      "source": "https://waterab.ir/product/%d8%b3%d9%87-%d8%b1%d8%a7%d9%87%db%8c-90-%d8%af%d8%b1%d8%ac%d9%87-%d8%b3%d8%a7%db%8c%d8%b2-160-%d8%b3%d9%87-%d8%b3%d8%b1-%da%a9%d9%88%d9%be%d9%84%d8%b1/",
+      "inStock": true
+    },
+    {
+      "id": 1160,
+      "name": "سه راهی 90 درجه سایز 110 سه سر کوپلر",
+      "slug": "سه-راهی-90-درجه-سایز-110-سه-سر-کوپلر",
+      "category": "سه-راهی",
+      "price": 2365000,
+      "sizes": [
+        110
+      ],
+      "angle": 90,
+      "description": "",
+      "specs": [],
+      "photos": [
+        "/images/original/1155.webp"
+      ],
+      "render": "tee-90",
+      "source": "https://waterab.ir/product/%d8%b3%d9%87-%d8%b1%d8%a7%d9%87%db%8c-90-%d8%af%d8%b1%d8%ac%d9%87-%d8%b3%d8%a7%db%8c%d8%b2-110-%d8%b3%d9%87-%d8%b3%d8%b1-%da%a9%d9%88%d9%be%d9%84%d8%b1/",
+      "inStock": true
+    },
+    {
+      "id": 1162,
+      "name": "سه راهی 90 درجه سایز 125 سه سر کوپلر",
+      "slug": "سه-راهی-90-درجه-سایز-125-سه-سر-کوپلر",
+      "category": "سه-راهی",
+      "price": 2574000,
+      "sizes": [
+        125
+      ],
+      "angle": 90,
+      "description": "",
+      "specs": [],
+      "photos": [
+        "/images/original/1155.webp"
+      ],
+      "render": "tee-90",
+      "source": "https://waterab.ir/product/%d8%b3%d9%87-%d8%b1%d8%a7%d9%87%db%8c-90-%d8%af%d8%b1%d8%ac%d9%87-%d8%b3%d8%a7%db%8c%d8%b2-125-%d8%b3%d9%87-%d8%b3%d8%b1-%da%a9%d9%88%d9%be%d9%84%d8%b1/",
+      "inStock": true
+    },
+    {
+      "id": 1134,
+      "name": "زانو 90 درجه سایز110 دوسر کوپلر",
+      "slug": "زانو-90-درجه-سایز110-دوسر-کوپلر",
+      "category": "زانو",
+      "price": 341000,
+      "sizes": [
+        110
+      ],
+      "angle": 90,
+      "description": "",
+      "specs": [],
+      "photos": [
+        "/images/original/1131.webp"
+      ],
+      "render": "elbow-90",
+      "source": "https://waterab.ir/product/%d8%b2%d8%a7%d9%86%d9%88-90-%d8%af%d8%b1%d8%ac%d9%87-%d8%b3%d8%a7%db%8c%d8%b2110-%d8%af%d9%88%d8%b3%d8%b1-%da%a9%d9%88%d9%be%d9%84%d8%b1/",
+      "inStock": true
+    },
+    {
+      "id": 1141,
+      "name": "زانو 90 درجه سایز160 دوسر کوپلر",
+      "slug": "زانو-90-درجه-سایز160-دوسر-کوپلر",
+      "category": "زانو",
+      "price": 730000,
+      "sizes": [
+        160
+      ],
+      "angle": 90,
+      "description": "",
+      "specs": [],
+      "photos": [
+        "/images/original/1131.webp"
+      ],
+      "render": "elbow-90",
+      "source": "https://waterab.ir/product/%d8%b2%d8%a7%d9%86%d9%88-90-%d8%af%d8%b1%d8%ac%d9%87-%d8%b3%d8%a7%db%8c%d8%b2160-%d8%af%d9%88%d8%b3%d8%b1-%da%a9%d9%88%d9%be%d9%84%d8%b1/",
+      "inStock": true
+    },
+    {
+      "id": 1139,
+      "name": "زانو 90 درجه سایز125 دوسر کوپلر",
+      "slug": "زانو-90-درجه-سایز125-دوسر-کوپلر",
+      "category": "زانو",
+      "price": 360000,
+      "sizes": [
+        125
+      ],
+      "angle": 90,
+      "description": "",
+      "specs": [],
+      "photos": [
+        "/images/original/1131.webp"
+      ],
+      "render": "elbow-90",
+      "source": "https://waterab.ir/product/%d8%b2%d8%a7%d9%86%d9%88-90-%d8%af%d8%b1%d8%ac%d9%87-%d8%b3%d8%a7%db%8c%d8%b2125-%d8%af%d9%88%d8%b3%d8%b1-%da%a9%d9%88%d9%be%d9%84%d8%b1/",
+      "inStock": true
+    },
+    {
+      "id": 1145,
+      "name": "زانو 90 درجه سایز160 تکجداره پوش فیت",
+      "slug": "زانو-90-درجه-سایز160-تکجداره-پوش-فیت",
+      "category": "زانو",
+      "price": 730000,
+      "sizes": [
+        160
+      ],
+      "angle": 90,
+      "description": "",
+      "specs": [],
+      "photos": [
+        "/images/original/1130.webp"
+      ],
+      "render": "elbow-90",
+      "source": "https://waterab.ir/product/%d8%b2%d8%a7%d9%86%d9%88-90-%d8%af%d8%b1%d8%ac%d9%87-%d8%b3%d8%a7%db%8c%d8%b2160-%d8%aa%da%a9%d8%ac%d8%af%d8%a7%d8%b1%d9%87-%d9%be%d9%88%d8%b4-%d9%81%db%8c%d8%aa/",
+      "inStock": true
+    },
+    {
+      "id": 1147,
+      "name": "زانو 90 درجه سایز125 تکجداره پوش فیت",
+      "slug": "زانو-90-درجه-سایز125-تکجداره-پوش-فیت",
+      "category": "زانو",
+      "price": 360000,
+      "sizes": [
+        125
+      ],
+      "angle": 90,
+      "description": "",
+      "specs": [],
+      "photos": [
+        "/images/original/1130.webp"
+      ],
+      "render": "elbow-90",
+      "source": "https://waterab.ir/product/%d8%b2%d8%a7%d9%86%d9%88-90-%d8%af%d8%b1%d8%ac%d9%87-%d8%b3%d8%a7%db%8c%d8%b2125-%d8%aa%da%a9%d8%ac%d8%af%d8%a7%d8%b1%d9%87-%d9%be%d9%88%d8%b4-%d9%81%db%8c%d8%aa/",
+      "inStock": true
+    },
+    {
+      "id": 1149,
+      "name": "زانو 90 درجه سایز110 تکجداره پوش فیت",
+      "slug": "زانو-90-درجه-سایز110-تکجداره-پوش-فیت",
+      "category": "زانو",
+      "price": 341000,
+      "sizes": [
+        110
+      ],
+      "angle": 90,
+      "description": "",
+      "specs": [],
+      "photos": [
+        "/images/original/1130.webp"
+      ],
+      "render": "elbow-90",
+      "source": "https://waterab.ir/product/%d8%b2%d8%a7%d9%86%d9%88-90-%d8%af%d8%b1%d8%ac%d9%87-%d8%b3%d8%a7%db%8c%d8%b2110-%d8%aa%da%a9%d8%ac%d8%af%d8%a7%d8%b1%d9%87-%d9%be%d9%88%d8%b4-%d9%81%db%8c%d8%aa/",
+      "inStock": true
+    },
+    {
+      "id": 1151,
+      "name": "سه راهی 45 درجه سایز 110 سه سر کوپلر",
+      "slug": "سه-راهی-45-درجه-سایز-110-سه-سر-کوپلر",
+      "category": "سه-راهی",
+      "price": 1980000,
+      "sizes": [
+        110
+      ],
+      "angle": 45,
+      "description": "",
+      "specs": [],
+      "photos": [
+        "/images/original/1091.webp"
+      ],
+      "render": "tee-45",
+      "source": "https://waterab.ir/product/%d8%b3%d9%87-%d8%b1%d8%a7%d9%87%db%8c-45-%d8%af%d8%b1%d8%ac%d9%87-%d8%b3%d8%a7%db%8c%d8%b2-110-%d8%b3%d9%87-%d8%b3%d8%b1-%da%a9%d9%88%d9%be%d9%84%d8%b1/",
+      "inStock": true
+    },
+    {
+      "id": 885,
+      "name": "زانو 45 درجه 160تکجداره پوش فیت",
+      "slug": "زانو-45-درجه-160تکجداره-به-پوش-فیت",
+      "category": "زانو",
+      "price": 730000,
+      "sizes": [
+        160
+      ],
+      "angle": 45,
+      "description": "",
+      "specs": [],
+      "photos": [
+        "/images/original/1019.webp"
+      ],
+      "render": "elbow-45",
+      "source": "https://waterab.ir/product/%d8%b2%d8%a7%d9%86%d9%88-45-%d8%af%d8%b1%d8%ac%d9%87-160%d8%aa%da%a9%d8%ac%d8%af%d8%a7%d8%b1%d9%87-%d8%a8%d9%87-%d9%be%d9%88%d8%b4-%d9%81%db%8c%d8%aa/",
+      "inStock": true
+    },
+    {
+      "id": 1027,
+      "name": "زانو 45 درجه 125 دو سر کوپلر",
+      "slug": "زانو-45-درجه-125-دو-سر-کوپلر",
+      "category": "زانو",
+      "price": 360000,
+      "sizes": [
+        125
+      ],
+      "angle": 45,
+      "description": "",
+      "specs": [],
+      "photos": [
+        "/images/original/1020.webp"
+      ],
+      "render": "elbow-45",
+      "source": "https://waterab.ir/product/%d8%b2%d8%a7%d9%86%d9%88-45-%d8%af%d8%b1%d8%ac%d9%87-125-%d8%af%d9%88-%d8%b3%d8%b1-%da%a9%d9%88%d9%be%d9%84%d8%b1/",
+      "inStock": true
+    },
+    {
+      "id": 887,
+      "name": "زانو 45 درجه 160 تکجداره به دوجداره",
+      "slug": "زانو-45-درجه-160-تکجداره-به-دوجداره",
+      "category": "زانو",
+      "price": 730000,
+      "sizes": [
+        160
+      ],
+      "angle": 45,
+      "description": "",
+      "specs": [],
+      "photos": [
+        "/images/original/1018.webp"
+      ],
+      "render": "elbow-45",
+      "source": "https://waterab.ir/product/%d8%b2%d8%a7%d9%86%d9%88-45-%d8%af%d8%b1%d8%ac%d9%87-160-%d8%aa%da%a9%d8%ac%d8%af%d8%a7%d8%b1%d9%87-%d8%a8%d9%87-%d8%af%d9%88%d8%ac%d8%af%d8%a7%d8%b1%d9%87/",
+      "inStock": true
+    },
+    {
+      "id": 912,
+      "name": "زانو 45 درجه 160 دو سر کوپلر",
+      "slug": "زانو-45-درجه-160-دو-سر-کوپلر",
+      "category": "زانو",
+      "price": 730000,
+      "sizes": [
+        160
+      ],
+      "angle": 45,
+      "description": "",
+      "specs": [],
+      "photos": [
+        "/images/original/1020.webp"
+      ],
+      "render": "elbow-45",
+      "source": "https://waterab.ir/product/%d8%b2%d8%a7%d9%86%d9%88-45-%d8%af%d8%b1%d8%ac%d9%87-160-%d8%af%d9%88-%d8%b3%d8%b1-%da%a9%d9%88%d9%be%d9%84%d8%b1/",
+      "inStock": true
+    },
+    {
+      "id": 1031,
+      "name": "زانو 45 درجه 125 تکجداره به دوجداره",
+      "slug": "زانو-45-درجه-125-تکجداره-به-دوجداره",
+      "category": "زانو",
+      "price": 360000,
+      "sizes": [
+        125
+      ],
+      "angle": 45,
+      "description": "",
+      "specs": [],
+      "photos": [
+        "/images/original/1018.webp"
+      ],
+      "render": "elbow-45",
+      "source": "https://waterab.ir/product/%d8%b2%d8%a7%d9%86%d9%88-45-%d8%af%d8%b1%d8%ac%d9%87-125-%d8%aa%da%a9%d8%ac%d8%af%d8%a7%d8%b1%d9%87-%d8%a8%d9%87-%d8%af%d9%88%d8%ac%d8%af%d8%a7%d8%b1%d9%87/",
+      "inStock": true
+    },
+    {
+      "id": 1033,
+      "name": "زانو 45 درجه 110 تکجداره به دوجداره",
+      "slug": "زانو-45-درجه-110-تکجداره-به-دوجداره",
+      "category": "زانو",
+      "price": 341000,
+      "sizes": [
+        110
+      ],
+      "angle": 45,
+      "description": "",
+      "specs": [],
+      "photos": [
+        "/images/original/1018.webp"
+      ],
+      "render": "elbow-45",
+      "source": "https://waterab.ir/product/%d8%b2%d8%a7%d9%86%d9%88-45-%d8%af%d8%b1%d8%ac%d9%87-110-%d8%aa%da%a9%d8%ac%d8%af%d8%a7%d8%b1%d9%87-%d8%a8%d9%87-%d8%af%d9%88%d8%ac%d8%af%d8%a7%d8%b1%d9%87/",
+      "inStock": true
+    },
+    {
+      "id": 1029,
+      "name": "زانو 45 درجه 110 دو سر کوپلر",
+      "slug": "زانو-45-درجه-110-دو-سر-کوپلر",
+      "category": "زانو",
+      "price": 341000,
+      "sizes": [
+        110
+      ],
+      "angle": 45,
+      "description": "",
+      "specs": [],
+      "photos": [
+        "/images/original/1020.webp"
+      ],
+      "render": "elbow-45",
+      "source": "https://waterab.ir/product/%d8%b2%d8%a7%d9%86%d9%88-45-%d8%af%d8%b1%d8%ac%d9%87-110-%d8%af%d9%88-%d8%b3%d8%b1-%da%a9%d9%88%d9%be%d9%84%d8%b1/",
+      "inStock": true
+    },
+    {
+      "id": 1037,
+      "name": "زانو 45 درجه 125تکجداره پوش فیت",
+      "slug": "زانو-45-درجه-125تکجداره-به-پوش-فیت",
+      "category": "زانو",
+      "price": 360000,
+      "sizes": [
+        125
+      ],
+      "angle": 45,
+      "description": "",
+      "specs": [],
+      "photos": [
+        "/images/original/1019.webp"
+      ],
+      "render": "elbow-45",
+      "source": "https://waterab.ir/product/%d8%b2%d8%a7%d9%86%d9%88-45-%d8%af%d8%b1%d8%ac%d9%87-125%d8%aa%da%a9%d8%ac%d8%af%d8%a7%d8%b1%d9%87-%d8%a8%d9%87-%d9%be%d9%88%d8%b4-%d9%81%db%8c%d8%aa/",
+      "inStock": true
+    },
+    {
+      "id": 1039,
+      "name": "زانو 45 درجه 110تکجداره پوش فیت",
+      "slug": "زانو-45-درجه-110تکجداره-به-پوش-فیت",
+      "category": "زانو",
+      "price": 341000,
+      "sizes": [
+        110
+      ],
+      "angle": 45,
+      "description": "",
+      "specs": [],
+      "photos": [
+        "/images/original/1019.webp"
+      ],
+      "render": "elbow-45",
+      "source": "https://waterab.ir/product/%d8%b2%d8%a7%d9%86%d9%88-45-%d8%af%d8%b1%d8%ac%d9%87-110%d8%aa%da%a9%d8%ac%d8%af%d8%a7%d8%b1%d9%87-%d8%a8%d9%87-%d9%be%d9%88%d8%b4-%d9%81%db%8c%d8%aa/",
+      "inStock": true
+    },
+    {
+      "id": 892,
+      "name": "تبدیل تکجداره 160 به دوجداره 125",
+      "slug": "تبدیل-تکجداره-160-به-دوجداره-125",
+      "category": "تبدیل",
+      "price": 963000,
+      "sizes": [
+        160,
+        125
+      ],
+      "angle": null,
+      "description": "",
+      "specs": [],
+      "photos": [
+        "/images/original/919.webp"
+      ],
+      "render": "reducer",
+      "source": "https://waterab.ir/product/%d8%aa%d8%a8%d8%af%db%8c%d9%84-%d8%aa%da%a9%d8%ac%d8%af%d8%a7%d8%b1%d9%87-160-%d8%a8%d9%87-%d8%af%d9%88%d8%ac%d8%af%d8%a7%d8%b1%d9%87-125/",
+      "inStock": true
+    },
+    {
+      "id": 883,
+      "name": "تبدیل تکجداره 160 به110 پوش فیت",
+      "slug": "تبدیل-تکجداره-160-به110-پوش-فیت",
+      "category": "تبدیل",
+      "price": 418000,
+      "sizes": [
+        160,
+        110
+      ],
+      "angle": null,
+      "description": "",
+      "specs": [],
+      "photos": [
+        "/images/original/918.webp"
+      ],
+      "render": "reducer",
+      "source": "https://waterab.ir/product/%d8%aa%d8%a8%d8%af%db%8c%d9%84-%d8%aa%da%a9%d8%ac%d8%af%d8%a7%d8%b1%d9%87-160-%d8%a8%d9%87110-%d9%be%d9%88%d8%b4-%d9%81%db%8c%d8%aa/",
+      "inStock": true
+    },
+    {
+      "id": 735,
+      "name": "سیفون 160 به لوله دوجداره",
+      "slug": "سیفون-160-به-لوله-دوجداره",
+      "category": "سیفون",
+      "price": 2950000,
+      "sizes": [
+        160
+      ],
+      "angle": null,
+      "description": "",
+      "specs": [],
+      "photos": [
+        "/images/original/729.webp",
+        "/images/original/1233.webp"
+      ],
+      "render": "trap",
+      "source": "https://waterab.ir/product/%d8%b3%db%8c%d9%81%d9%88%d9%86-160-%d8%a8%d9%87-%d9%84%d9%88%d9%84%d9%87-%d8%af%d9%88%d8%ac%d8%af%d8%a7%d8%b1%d9%87/",
+      "inStock": true
+    },
+    {
+      "id": 734,
+      "name": "سیفون 160 به لوله تکجداره",
+      "slug": "سیفون-160-به-لوله-تکجداره",
+      "category": "سیفون",
+      "price": 2950000,
+      "sizes": [
+        160
+      ],
+      "angle": null,
+      "description": "",
+      "specs": [],
+      "photos": [
+        "/images/original/731.webp",
+        "/images/original/1232.webp"
+      ],
+      "render": "trap",
+      "source": "https://waterab.ir/product/%d8%b3%db%8c%d9%81%d9%88%d9%86-160-%d8%a8%d9%87-%d9%84%d9%88%d9%84%d9%87-%d8%aa%da%a9%d8%ac%d8%af%d8%a7%d8%b1%d9%87/",
+      "inStock": true
+    },
+    {
+      "id": 733,
+      "name": "سیفون 125 به لوله دوجداره",
+      "slug": "سیفون-125-به-لوله-دوجداره",
+      "category": "سیفون",
+      "price": 1870000,
+      "sizes": [
+        125
+      ],
+      "angle": null,
+      "description": "",
+      "specs": [],
+      "photos": [
+        "/images/original/729.webp",
+        "/images/original/1233.webp"
+      ],
+      "render": "trap",
+      "source": "https://waterab.ir/product/%d8%b3%db%8c%d9%81%d9%88%d9%86-125-%d8%a8%d9%87-%d9%84%d9%88%d9%84%d9%87-%d8%af%d9%88%d8%ac%d8%af%d8%a7%d8%b1%d9%87/",
+      "inStock": true
+    },
+    {
+      "id": 732,
+      "name": "سیفون 125 به لوله تکجداره",
+      "slug": "سیفون-125-به-لوله-تکجداره",
+      "category": "سیفون",
+      "price": 1870000,
+      "sizes": [
+        125
+      ],
+      "angle": null,
+      "description": "",
+      "specs": [],
+      "photos": [
+        "/images/original/731.webp",
+        "/images/original/1232.webp"
+      ],
+      "render": "trap",
+      "source": "https://waterab.ir/product/%d8%b3%db%8c%d9%81%d9%88%d9%86-125-%d8%a8%d9%87-%d9%84%d9%88%d9%84%d9%87-%d8%aa%da%a9%d8%ac%d8%af%d8%a7%d8%b1%d9%87/",
+      "inStock": true
+    },
+    {
+      "id": 668,
+      "name": "سیفون 110 به لوله دوجداره",
+      "slug": "سیفون-110-به-لوله-دوجداره",
+      "category": "سیفون",
+      "price": 1450000,
+      "sizes": [
+        110
+      ],
+      "angle": null,
+      "description": "",
+      "specs": [],
+      "photos": [
+        "/images/original/729.webp",
+        "/images/original/1233.webp"
+      ],
+      "render": "trap",
+      "source": "https://waterab.ir/product/%d8%b3%db%8c%d9%81%d9%88%d9%86-110-%d8%a8%d9%87-%d9%84%d9%88%d9%84%d9%87-%d8%af%d9%88%d8%ac%d8%af%d8%a7%d8%b1%d9%87/",
+      "inStock": true
+    },
+    {
+      "id": 666,
+      "name": "سیفون 110 به لوله  تکجداره",
+      "slug": "سیفون-110-به-لوله-110-تکجداره",
+      "category": "سیفون",
+      "price": 1450000,
+      "sizes": [
+        110
+      ],
+      "angle": null,
+      "description": "",
+      "specs": [],
+      "photos": [
+        "/images/original/731.webp",
+        "/images/original/1232.webp"
+      ],
+      "render": "trap",
+      "source": "https://waterab.ir/product/%d8%b3%db%8c%d9%81%d9%88%d9%86-110-%d8%a8%d9%87-%d9%84%d9%88%d9%84%d9%87-110-%d8%aa%da%a9%d8%ac%d8%af%d8%a7%d8%b1%d9%87/",
+      "inStock": true
+    },
+    {
+      "id": 569,
+      "name": "تبدیل تکجداره به دوجداره سایز 110",
+      "slug": "تبدیل",
+      "category": "تبدیل",
+      "price": 418000,
+      "sizes": [
+        110
+      ],
+      "angle": null,
+      "description": "",
+      "specs": [],
+      "photos": [
+        "/images/original/920.webp"
+      ],
+      "render": "reducer",
+      "source": "https://waterab.ir/product/%d8%aa%d8%a8%d8%af%db%8c%d9%84/",
+      "inStock": true
+    },
+    {
+      "id": 568,
+      "name": "زانو",
+      "slug": "زانو",
+      "category": "اتصال",
+      "price": null,
+      "sizes": [],
+      "angle": null,
+      "description": "",
+      "specs": [],
+      "photos": [],
+      "render": "tee",
+      "source": "https://waterab.ir/product/%d8%b2%d8%a7%d9%86%d9%88/",
+      "inStock": true
+    },
+    {
+      "id": 563,
+      "name": "لوله کاروگیت 160",
+      "slug": "لوله-کاروگیت-160",
+      "category": "لوله",
+      "price": 3312000,
+      "sizes": [
+        160
+      ],
+      "angle": null,
+      "description": "",
+      "specs": [
+        {
+          "label": "لوله کاروگیت",
+          "value": "شاخه شش متری استاندارد31.5KN (SN8)"
+        }
+      ],
+      "photos": [
+        "/images/original/657.webp"
+      ],
+      "render": "pipe",
+      "source": "https://waterab.ir/product/%d9%84%d9%88%d9%84%d9%87-%da%a9%d8%a7%d8%b1%d9%88%da%af%db%8c%d8%aa-160/",
+      "inStock": true
+    },
+    {
+      "id": 562,
+      "name": "لوله کاروگیت 125",
+      "slug": "لوله-کاروگیت-125",
+      "category": "لوله",
+      "price": 2691000,
+      "sizes": [
+        125
+      ],
+      "angle": null,
+      "description": "",
+      "specs": [
+        {
+          "label": "لوله کاروگیت",
+          "value": "شاخه شش متری استاندارد31.5KN (SN8)"
+        }
+      ],
+      "photos": [
+        "/images/original/657.webp"
+      ],
+      "render": "pipe",
+      "source": "https://waterab.ir/product/%d9%84%d9%88%d9%84%d9%87-%da%a9%d8%a7%d8%b1%d9%88%da%af%db%8c%d8%aa-125/",
+      "inStock": true
+    },
+    {
+      "id": 559,
+      "name": "لوله کاروگیت 110",
+      "slug": "لوله-کاروگیت-110",
+      "category": "لوله",
+      "price": 2277000,
+      "sizes": [
+        110
+      ],
+      "angle": null,
+      "description": "",
+      "specs": [
+        {
+          "label": "کاروگیت 110",
+          "value": "شاخه شش متری استاندارد31.5KN (SN8)"
+        }
+      ],
+      "photos": [
+        "/images/original/657.webp"
+      ],
+      "render": "pipe",
+      "source": "https://waterab.ir/product/%d9%84%d9%88%d9%84%d9%87-%da%a9%d8%a7%d8%b1%d9%88%da%af%db%8c%d8%aa-110/",
+      "inStock": true
+    },
+    {
+      "id": 510,
+      "name": "اتصالات پلی اتیلن",
+      "slug": "اتصالات-پلی-اتیلن",
+      "category": "اتصال",
+      "price": null,
+      "sizes": [],
+      "angle": null,
+      "description": "اتصالات در سایزهای مختلف به دو صورت پوش فیت و جوشی تولید میشوند.",
+      "specs": [],
+      "photos": [],
+      "render": "tee",
+      "source": "https://waterab.ir/product/%d8%a7%d8%aa%d8%b5%d8%a7%d9%84%d8%a7%d8%aa-%d9%be%d9%84%db%8c-%d8%a7%d8%aa%db%8c%d9%84%d9%86/",
+      "inStock": true
+    }
+  ],
+  "posts": [
+    {
+      "slug": "رابط-های-کیت-انشعاب",
+      "title": "رابط های کیت انشعاب",
+      "body": "رابط ها کارهای مختلفی میکنند از جمله ارتباط سایزهای مختلف را با یکدگیر برقرار میکنند.",
+      "modified": "2026-10-14"
+    },
+    {
+      "slug": "سیفون-سفید-رنگ",
+      "title": "سیفون سفید رنگ",
+      "body": "سیفون ها میتوانند در رنگهای گوناگون تولید شوند ، بدون اینکه در قیمت آنها تفاوتی باشد.",
+      "modified": "2026-10-14"
+    },
+    {
+      "slug": "زانو-کاروگیت",
+      "title": "زانو کاروگیت",
+      "body": "زانو کاروگیت زانوهای کاروگیت دو جداره کارکرد های مختلفی دارند .",
+      "modified": "2026-10-14"
+    },
+    {
+      "slug": "لوله-های-کاروگیت-فاضلابی",
+      "title": "لوله های کاروگیت فاضلابی",
+      "body": "لوله های کاروگیت فاضلابی یکی از مناسبترین انتخاب ها برای انتقال ثقلی آب و فاضلاب در فشارهای کمتر از یک بار است .",
+      "modified": "2026-10-06"
+    },
+    {
+      "slug": "سیفون-های-مقرون-به-صرفه-وارد-بازار-شدند",
+      "title": "سیفون های مقرون به صرفه وارد بازار شدند.",
+      "body": "عملکرد سیفون های نسل جدید ، سازگاری با لوله های دوجداره کاروگیت است . این لوله ها در بخش انشعاب فاضلاب خانگی قا مقاومتی حدود دو برابر لوله های تکجداره فعلی هستند و قیمتی که با وجود نوسانات بازار حدود 30% کمتر است .",
+      "modified": "2026-10-14"
+    }
+  ],
+  "about": {
+    "text": "گروه صنعتی واتر آب ، با 25 سال سابقه فعالیت در تولید و توزیع قطعات فاضلابی در داخل کشور و نیز در کشورهای همسایه در حال فعالیت است. این وب سایت بخش کوچکی از فعالیت های ما را تشکیل میدهد.واتر آب ، متشکل از کنسرسیومی از شرکت های مستقر در شهر صنعتی کاوه (ساوه ) می باشد که قادر به تامین بسیاری از قطعات و ملزومات این صنعت است. اعتبار ما به پاسخ گویی بر اساس مشتری مداری است . اتصالات فاضلابی تا سایز 1000 میلی متری چاهک استخرهای کشاورزی کیت های انشعاب خانگیلوله های محافظ رایزر این تصاویر واقعی و بخشی از امکانات ما است و نه صرفا تبلیغاتی . خطوط لوله دو جداره کاروگیت تجهیزات آزمایشگاه: تست مقاومت حلقوی ، MFI ، OIT ، تست دوده ، ضربه ، اکسایش و ...",
+    "photos": [
+      "/images/original/facility-1.webp",
+      "/images/original/facility-2.webp",
+      "/images/original/facility-3.webp"
+    ]
+  },
+  "logo": "/images/original/logo.webp",
+  "imported": "2026-12-20"
+}

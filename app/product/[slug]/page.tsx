@@ -1,0 +1,19 @@
+import {notFound} from "next/navigation";
+import Link from "next/link";
+import {Phone, ShieldCheck, Truck, ArrowLeft, Info} from "lucide-react";
+import {products, catBySlug,categoryUrl,productUrl,asset,renderImage,priceText,fa,primaryPhone,domain,categoryProducts} from "@/lib/catalog";
+import Breadcrumb from "@/components/Breadcrumb";
+import ProductCard from "@/components/ProductCard";
+import QuoteButton from "@/components/QuoteButton";
+import JsonLd from "@/components/JsonLd";
+import {seo} from "@/lib/seo";
+export const dynamicParams=false;
+export function generateStaticParams(){return products.map(p=>({slug:p.slug}))}
+type Params={params:Promise<{slug:string}>}
+export async function generateMetadata({params}:Params){const slug=decodeURIComponent((await params).slug);const p=products.find(x=>x.slug===slug);if(!p)return {};return seo(p.name,"مشاهده مشخصات "+p.name+"، قیمت ثبت‌شده و استعلام خرید از واترآب.",productUrl(p),p.photos[0]||"/images/render/"+p.render+".webp")}
+export default async function ProductPage({params}:Params){const slug=decodeURIComponent((await params).slug);const p=products.find(x=>x.slug===slug);if(!p)notFound();const cat=catBySlug(p.category);const related=categoryProducts(p.category).filter(x=>x.id!==p.id).slice(0,4);
+ return <article className="container inner-page"><Breadcrumb items={[{label:"محصولات",href:"/محصولات/"},{label:cat?.title||"اتصالات",href:categoryUrl(p.category)},{label:p.name}]}/><div className="detail-grid"><div><div className="detail-image"><img src={renderImage(p.render)} alt={"رندر سه‌بعدی نمونه "+p.name} width={640} height={500} fetchPriority="high"/></div><p className="image-disclaimer"><Info size={15}/> رندر سه‌بعدی، تصویر نمونه خانواده محصول است؛ برای تطبیق دقیق تصاویر مرجع را ببینید.</p>{p.photos.length>0&&<div className="original-photos"><h2>تصاویر مرجع محصول</h2><div>{p.photos.map((v,i)=><a key={v} href={asset(v)} target="_blank" rel="noreferrer"><img src={asset(v)} alt={p.name+"، تصویر مرجع "+fa(i+1)} loading="lazy" width={240} height={200}/></a>)}</div></div>}</div><div className="detail-copy"><Link prefetch={false} className="product-category" href={categoryUrl(p.category)}>{cat?.title||"اتصالات"}</Link><h1>{p.name}</h1><p className="detail-description">{p.description||("این محصول از خانواده "+(cat?.title||"اتصالات فاضلابی")+" در کاتالوگ واترآب است. برای دریافت مشخصات فنی دقیق، سازگاری و موجودی با کارشناسان فروش تماس بگیرید.")}</p><div className="detail-price"><small>قیمت ثبت‌شده در کاتالوگ</small><strong>{priceText(p.price)}</strong><span>برای قیمت روز و موجودی استعلام بگیرید.</span></div>
+ <dl className="specs"><div><dt>دسته محصول</dt><dd>{cat?.title}</dd></div>{p.sizes.length>0&&<div><dt>سایز درج‌شده در نام</dt><dd>{p.sizes.map(fa).join(" / ")} میلی‌متر</dd></div>}{p.angle&&<div><dt>زاویه</dt><dd>{fa(p.angle)} درجه</dd></div>}{[563,562,559].includes(p.id)&&<div><dt>طول شاخه</dt><dd>۶ متر</dd></div>}<div><dt>کد محصول</dt><dd>{fa(p.id)}</dd></div></dl><QuoteButton id={p.id}/><a href={"tel:"+primaryPhone} className="button secondary detail-phone"><Phone size={18}/> مشاوره خرید و استعلام تلفنی</a><div className="detail-benefits"><span><Truck size={18}/> ارسال سفارش</span><span><ShieldCheck size={18}/> مشاوره پیش از خرید</span></div></div></div>
+ {related.length>0&&<section className="section"><div className="section-heading"><h2>محصولات مرتبط</h2><Link prefetch={false} href={categoryUrl(p.category)} className="section-link">مشاهده همه <ArrowLeft size={18}/></Link></div><div className="product-grid">{related.map(r=><ProductCard key={r.id} product={r}/>)}</div></section>}
+ <JsonLd data={{"@context":"https://schema.org","@type":"Product",name:p.name,sku:String(p.id),image:[domain+(p.photos[0]||"/images/render/"+p.render+".webp")],description:p.description||p.name+" در کاتالوگ واترآب",url:domain+encodeURI(productUrl(p)),category:cat?.title,brand:{"@type":"Brand",name:"واترآب"}}}/>
+ </article>}
