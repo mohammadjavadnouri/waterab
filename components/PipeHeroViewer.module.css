@@ -1,0 +1,129 @@
+.viewer {
+  position: relative;
+  width: 100%;
+  min-width: 0;
+}
+.viewport {
+  position: relative;
+  width: 100%;
+  aspect-ratio: 1.34;
+  overflow: hidden;
+  border-radius: 22px;
+  isolation: isolate;
+}
+.poster {
+  position: absolute;
+  inset: 0;
+  width: 100%;
+  height: 100%;
+  object-fit: contain;
+  filter: drop-shadow(0 22px 15px #031622a0);
+  opacity: 1;
+  transition: opacity 180ms ease;
+  pointer-events: none;
+}
+.hiddenPoster { opacity: 0; }
+.stage {
+  position: absolute;
+  inset: 0;
+  opacity: 0;
+  pointer-events: none;
+}
+.activeStage {
+  opacity: 1;
+  pointer-events: auto;
+  transition: opacity 180ms ease;
+}
+.canvas {
+  display: block;
+  width: 100%;
+  height: 100%;
+  outline: none;
+  cursor: grab;
+  touch-action: none;
+}
+.canvas:active { cursor: grabbing; }
+.canvas:focus-visible { outline: 2px solid #ffc844; outline-offset: -3px; border-radius: 20px; }
+.viewerTag {
+  position: absolute;
+  top: 14px;
+  right: 14px;
+  z-index: 2;
+  display: inline-flex;
+  align-items: center;
+  gap: 7px;
+  padding: 6px 12px;
+  border: 1px solid #d5f3f42c;
+  border-radius: 30px;
+  color: #e0f6f7;
+  background: #092b36b8;
+  font-size: 11px;
+  font-weight: 650;
+  pointer-events: none;
+}
+.viewerTag svg { color: #f7c74d; }
+.toolbar {
+  position: relative;
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  justify-content: center;
+  gap: 10px 12px;
+  border: 1px solid #d6f1f322;
+  background: #071f2ca0;
+  border-radius: 14px;
+  padding: 10px 12px;
+  margin: 0 10px;
+  min-height: 55px;
+}
+.hint {
+  color: #c9e6e9;
+  font-size: 11px;
+  line-height: 1.55;
+  display: flex;
+  flex: 1;
+  align-items: center;
+  gap: 6px;
+  margin: 0;
+}
+.hint svg { color: #f7c74d; flex: 0 0 auto; }
+.controls { display: flex; align-items: center; gap: 8px; flex-wrap: wrap; }
+.controls button {
+  appearance: none;
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  gap: 6px;
+  height: 38px;
+  min-width: 38px;
+  border: 1px solid #d7eff224;
+  background: #ffffff0b;
+  color: #eaf8fa;
+  border-radius: 8px;
+  padding: 0 9px;
+  cursor: pointer;
+  transition: color .16s, background .16s, border-color .16s;
+  font-family: inherit;
+}
+.controls button:hover, .controls button:focus-visible { color: #ffd35d; background: #ffce4420; border-color: #ffd35d8c; }
+.controls button:focus-visible { outline: 2px solid #ffd35d; outline-offset: 2px; }
+.controls .mode { color: #f8d36e; font-size: 11px; font-weight: 700; padding-inline: 9px; white-space: nowrap; }
+.iconGroup { display:flex; align-items:center; gap:5px; direction:rtl; }
+.iconGroup button { padding: 0; }
+@media (max-width: 1130px) {
+  .toolbar { flex-direction: column; padding: 9px; gap: 8px; }
+  .hint { justify-content:center; text-align:center; }
+}
+@media (max-width: 640px) {
+  .viewport { aspect-ratio: 1.3; border-radius: 14px; }
+  .toolbar { margin: 0 0 10px; padding: 9px 5px; }
+  .viewerTag { top: 8px; right: 8px; font-size: 10px; padding: 4px 8px; }
+  .controls { width: 100%; justify-content: center; gap: 6px; }
+  .controls button { height: 39px; min-width: 39px; }
+  .controls .mode { font-size: 11px; padding-inline: 7px; }
+  .iconGroup { gap: 4px; }
+  .hint { font-size: 11px; }
+}
+@media (prefers-reduced-motion: reduce) {
+  .poster, .activeStage, .controls button { transition: none; }
+}
